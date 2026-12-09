@@ -19,9 +19,9 @@ This is the basic theory deliverable. It does not claim the 120-minute advanced 
 
 Replace the placeholders after publication. The YouTube URL may be unlisted.
 
-- Student's GitHub repository: `https://github.com/<COURSE-USERNAME>/<REPOSITORY>`
-- Shared YouTube recording: `https://www.youtube.com/watch?v=<VIDEO_ID>`
-- Direct editable PowerPoint URL: `https://github.com/<COURSE-USERNAME>/<REPOSITORY>/blob/main/presentation.pptx`
+- Student's GitHub repository: `https://github.com/SoundwaveTheSuperior/Technical-Presentation-Team-Project-IT.git`
+- Shared YouTube recording: `https://youtu.be/DWG-37JwH2Q`
+- Direct editable PowerPoint URL: `https://github.com/SoundwaveTheSuperior/Technical-Presentation-Team-Project-IT/blob/main/presentation.pptx`
 - Local PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF viewing copy: [presentation.pdf](presentation.pdf)
 - Narrated MP4: [narrated-presentation.mp4](narrated-presentation.mp4)
